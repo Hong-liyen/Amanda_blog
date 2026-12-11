@@ -8,3 +8,9 @@ const showMenu = (toggleId, navId)  =>{
     })
 }
 showMenu('nav_toggle', 'nav_menu')
+
+var topButton = document.getElementById('right-fixed');
+topButton.onclick = function (){
+    console.log(123)
+	window.scrollTo(0,0);
+}
