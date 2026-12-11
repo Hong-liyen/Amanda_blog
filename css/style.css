@@ -57,6 +57,14 @@ ul li:hover .fa-caret-down{
 .header, .copyright{
     background-color: rgb(230, 230, 230);
 }
+#right-fixed{
+    position: fixed;
+    width: 55px;
+    right: 15px;
+    bottom: 0;
+    z-index: 1;
+    transform: translateY(-50%);
+}
 @media screen and (max-width: 991px) {
     ul li a{
         padding: 15px;
@@ -125,11 +133,14 @@ ul li:hover .fa-caret-down{
     .nav_menu{
         position: absolute;
         left: 0;
-        top: 2rem;
+        top: 3rem;
         width: 100%;
         height: calc(100vh - 3.5rem);
         overflow: auto;
         opacity: 0;
+    }
+    .top_header{
+        padding: 8px 0;
     }
     .show_menu{
         opacity: 1;
